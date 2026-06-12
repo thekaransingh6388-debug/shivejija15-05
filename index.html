@@ -3,50 +3,42 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=yes">
-  <title>PANKAJ BHARDWAJ | Stock Market Telegram</title>
-<!-- Meta Pixel Code - Enhanced with both PageView and manual tracking -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1429196778916980');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1429196778916980&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
-
-<!-- Additional Event Tracking Helper: Facebook Pixel + Custom Subscribe/Lead/Join events -->
-<script>
-  // Enhanced pixel utility to guarantee event tracking across all CTA buttons
-  window.trackTelegramClick = function(buttonName, buttonPosition, eventType = 'Lead') {
-    if (typeof fbq === 'function') {
-      // Track Lead event (core conversion)
-      fbq('track', 'Lead', {
-        content_name: buttonName,
-        content_category: 'Telegram_Join',
-        button_position: buttonPosition,
-        currency: 'INR',
-        value: 0
-      });
-      // Also track Subscribe event for deeper funnel analysis
-      fbq('track', 'Subscribe', {
-        content_name: 'Telegram_Channel_Join',
-        button_name: buttonName,
-        location: buttonPosition
-      });
-      console.log(`[Pixel Track] ${eventType} - ${buttonName} at ${buttonPosition}`);
-    } else {
-      console.warn('Facebook Pixel not loaded yet');
-    }
-  };
-</script>
+  <title>PANKAJ BHARDWAJ | Stock Market Telegram - Official Channel</title>
+  
+  <!-- NEW Meta Pixel Code - UPDATED PIXEL ID: 1429196778916980 -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    
+    // NEW PIXEL ID: 1429196778916980
+    fbq('init', '1429196778916980');
+    fbq('track', 'PageView', {
+      page_type: 'Telegram_Subscribe_Landing_Official',
+      creator: 'PANKAJ_BHARDWAJ',
+      niche: 'Stock_Market_Options_Nifty_BankNifty',
+      timestamp: new Date().toISOString()
+    });
+    
+    // Custom landing event for funnel analysis
+    fbq('trackCustom', 'StockMarketLandingVisit', {
+      source: 'direct',
+      device: window.innerWidth > 768 ? 'desktop' : 'mobile',
+      pixel_id: '1429196778916980',
+      channel_link: 't.me/+YdkXP1QvkE1jODg9'
+    });
+    
+    console.log('✅ Facebook Pixel Initialized - ID: 1429196778916980');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1429196778916980&ev=PageView&noscript=1"/>
+  </noscript>
+  <!-- End Meta Pixel Code -->
 
   <style>
     * {
@@ -56,7 +48,6 @@ src="https://www.facebook.com/tr?id=1429196778916980&ev=PageView&noscript=1"
     }
 
     body {
-      /* NEW BACKGROUND: dark gradient with richer tones */
       background: radial-gradient(circle at 10% 20%, #0a0f1e, #03060c);
       font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, 'Poppins', 'Roboto', sans-serif;
       display: flex;
@@ -66,7 +57,7 @@ src="https://www.facebook.com/tr?id=1429196778916980&ev=PageView&noscript=1"
       padding: 20px 16px;
     }
 
-    /* Main card — soft glassmorphism, good contrast */
+    /* Main card — premium glassmorphism */
     .landing-card {
       max-width: 620px;
       width: 100%;
@@ -79,7 +70,7 @@ src="https://www.facebook.com/tr?id=1429196778916980&ev=PageView&noscript=1"
       border: 1px solid rgba(59,130,246,0.35);
     }
 
-    /* Logo section (updated image) */
+    /* Logo section */
     .logo-wrapper {
       text-align: center;
       margin-bottom: 18px;
@@ -132,7 +123,7 @@ src="https://www.facebook.com/tr?id=1429196778916980&ev=PageView&noscript=1"
       border: 0.5px solid #2d4379;
     }
 
-    /* Stock benefits section - fresh text colors for readability */
+    /* Stock benefits section */
     .stock-benefits {
       background: rgba(2, 8, 20, 0.75);
       backdrop-filter: blur(4px);
@@ -187,27 +178,17 @@ src="https://www.facebook.com/tr?id=1429196778916980&ev=PageView&noscript=1"
       font-weight: 600;
     }
 
-    /* TWO BUTTONS directly below name "PANKAJ BHARDWAJ" + ONE EXTRA SUBSCRIBE BUTTON (telegram) + additional event tool */
-    .double-buttons-above {
-      margin: 8px 0 6px;
-    }
-    .btn-stack {
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-      margin-bottom: 10px;
-    }
-    /* Dark blue button style (exactly dark blue) */
-    .telegram-btn {
+    /* Button Styles - Premium Dark Blue */
+    .telegram-btn, .subscribe-telegram-btn {
       display: flex;
       align-items: center;
       justify-content: center;
       gap: 12px;
-      background: #0f2b6d;   /* deep dark blue */
+      background: #0f2b6d;
       border: none;
       padding: 16px 18px;
       border-radius: 60px;
-      font-size: 1.2rem;
+      font-size: 1.1rem;
       font-weight: 700;
       color: white;
       cursor: pointer;
@@ -219,21 +200,20 @@ src="https://www.facebook.com/tr?id=1429196778916980&ev=PageView&noscript=1"
       border-bottom: 2px solid #3b6eff;
       letter-spacing: 0.3px;
     }
-    .telegram-btn i {
+    .telegram-btn i, .subscribe-telegram-btn i {
       font-style: normal;
       font-size: 1.35rem;
       filter: drop-shadow(0 1px 1px black);
     }
-    .telegram-btn:hover {
+    .telegram-btn:hover, .subscribe-telegram-btn:hover {
       background: #072049;
       transform: scale(1.01);
       box-shadow: 0 18px 25px -12px black;
       border-bottom-color: #6a9eff;
     }
-    .telegram-btn:active {
+    .telegram-btn:active, .subscribe-telegram-btn:active {
       transform: scale(0.98);
     }
-    /* second button same dark blue but slight tone */
     .btn-second {
       background: #0b2560;
       border-bottom: 2px solid #2b56ed;
@@ -241,47 +221,28 @@ src="https://www.facebook.com/tr?id=1429196778916980&ev=PageView&noscript=1"
     .btn-second:hover {
       background: #061842;
     }
-    
-    /* NEW third subscribe button (extra event tracking / join telegram channel variant) - also same family */
     .btn-third {
       background: #103299;
       border-bottom: 2px solid #5f8aff;
-      margin-top: 6px;
     }
     .btn-third:hover {
       background: #0a2577;
     }
+
+    .double-buttons-above {
+      margin: 8px 0 6px;
+    }
+    .btn-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-bottom: 10px;
+    }
     
-    /* SUBSCRIBE BUTTON (telegram specific with subscription tracking) - standalone for event pixel */
     .subscribe-special-wrapper {
       margin: 16px 0 12px;
     }
-    .subscribe-telegram-btn {
-      background: linear-gradient(95deg, #0a2b5e, #0f3b82);
-      border-bottom: 2px solid #5f8aff;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 12px;
-      background: #132e6b;
-      border: none;
-      padding: 15px 18px;
-      border-radius: 60px;
-      font-size: 1.1rem;
-      font-weight: 700;
-      color: white;
-      cursor: pointer;
-      transition: all 0.25s ease;
-      text-decoration: none;
-      width: 100%;
-      text-align: center;
-      box-shadow: 0 10px 18px -5px black;
-      letter-spacing: 0.2px;
-    }
-    .subscribe-telegram-btn:hover {
-      background: #0b2162;
-      transform: scale(1.01);
-    }
+    
     .live-pulse {
       display: inline-flex;
       align-items: center;
@@ -328,7 +289,6 @@ src="https://www.facebook.com/tr?id=1429196778916980&ev=PageView&noscript=1"
       width: fit-content;
       margin: 6px auto 0;
     }
-    /* Mobile perfect adjustments */
     @media (max-width: 550px) {
       .landing-card {
         padding: 20px 18px 36px;
@@ -337,7 +297,7 @@ src="https://www.facebook.com/tr?id=1429196778916980&ev=PageView&noscript=1"
         font-size: 1.85rem;
       }
       .telegram-btn, .subscribe-telegram-btn {
-        font-size: 1rem;
+        font-size: 0.95rem;
         padding: 13px 14px;
         gap: 8px;
       }
@@ -353,24 +313,38 @@ src="https://www.facebook.com/tr?id=1429196778916980&ev=PageView&noscript=1"
         padding: 16px 18px;
       }
     }
-    .section-title {
-      font-size: 0.8rem;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      color: #6c8fd1;
-      text-align: center;
-      margin: 8px 0 4px;
-    }
     hr {
       border-color: #1f3560;
       margin: 12px 0;
+    }
+    .toast-msg {
+      position: fixed;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: linear-gradient(135deg, #0f2b6d, #1a3a8a);
+      color: white;
+      padding: 10px 20px;
+      border-radius: 50px;
+      font-size: 12px;
+      font-weight: 700;
+      z-index: 1000;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      pointer-events: none;
+      white-space: nowrap;
+      letter-spacing: 0.3px;
+    }
+    .toast-msg.show {
+      opacity: 1;
     }
   </style>
 </head>
 <body>
 
 <div class="landing-card">
-  <!-- Logo updated as per new link -->
+  <!-- Logo -->
   <div class="logo-wrapper">
     <div class="circle-logo">
       <img class="logo-img" src="https://karanmetalabe.com/wp-content/uploads/2025/11/download-9.jpg" 
@@ -387,52 +361,50 @@ src="https://www.facebook.com/tr?id=1429196778916980&ev=PageView&noscript=1"
     </div>
   </div>
 
-  <!-- ========== TWO JOIN TELEGRAM BUTTONS directly below name (ke niche) ========= -->
+  <!-- ========== TWO JOIN TELEGRAM BUTTONS (Below Name) ========= -->
   <div class="double-buttons-above">
     <div class="btn-stack">
-      <!-- Join Button 1 - Primary (immediately after name) -->
-      <a href="https://t.me/+JtulbKXI8aE5N2Fl" 
+      <!-- Join Button 1 - Primary -->
+      <a href="https://t.me/+YdkXP1QvkE1jODg9" 
          target="_blank" 
          rel="noopener noreferrer"
          class="telegram-btn"
          id="joinBtnPrimary"
-         data-track-name="Join Button Primary (Below Name)"
-         data-position="first_under_name">
+         data-button-name="Join Button Primary (Below Name)"
+         data-button-position="first_under_name">
         <i>📱</i> JOIN TELEGRAM CHANNEL
       </a>
       
-      <!-- Join Button 2 - Second button same link (second under name) -->
-      <a href="https://t.me/+JtulbKXI8aE5N2Fl" 
+      <!-- Join Button 2 - Second button -->
+      <a href="https://t.me/+YdkXP1QvkE1jODg9" 
          target="_blank" 
          rel="noopener noreferrer"
          class="telegram-btn btn-second"
          id="joinBtnSecondary"
-         data-track-name="Join Button Secondary (Below Name 2)"
-         data-position="second_under_name">
+         data-button-name="Join Button Secondary (Below Name 2)"
+         data-button-position="second_under_name">
         <i>⚡</i> GET FREE CALLS → JOIN NOW
       </a>
     </div>
   </div>
 
-  <!-- ***** EXTRA SUBSCRIBE BUTTON + EVENT TOOL PIXEL TRACKING ***** -->
-  <!-- As per requirement: "subscribe button & join telegram channel & event tool pixel tracke karke" 
-       We provide a dedicated SUBSCRIBE (Telegram Subscription) button with enhanced event tracking -->
+  <!-- ***** EXTRA SUBSCRIBE BUTTON with dedicated tracking ***** -->
   <div class="subscribe-special-wrapper">
-    <a href="https://t.me/+JtulbKXI8aE5N2Fl" 
+    <a href="https://t.me/+YdkXP1QvkE1jODg9" 
        target="_blank" 
        rel="noopener noreferrer"
-       class="subscribe-telegram-btn"
+       class="subscribe-telegram-btn btn-third"
        id="subscribeBtnSpecial"
-       data-track-name="Subscribe Telegram Button (Special)"
-       data-position="dedicated_subscribe_section">
+       data-button-name="Subscribe Telegram Button (Special)"
+       data-button-position="dedicated_subscribe_section">
       <i>🔔</i> 📢 SUBSCRIBE TO TELEGRAM ALERTS
     </a>
     <div class="event-badge-extra">
-      🎯 Pixel Tracked: Subscribe + Lead + CustomEvent
+      🎯 Pixel Tracked: Lead + Subscribe + CompleteRegistration + CustomEvent
     </div>
   </div>
 
-  <!-- Stock related section: exactly as demanded 3-5 lines with NIFTY points etc -->
+  <!-- Stock related section: NIFTY points and benefits -->
   <div class="stock-benefits">
     <div class="benefit-line">
       <span class="check-icon">✓</span> <strong>NIFTY, BANKNIFTY & STOCK OPTIONS</strong> — Get up to <span class="highlight">100-300 Points</span>
@@ -451,7 +423,6 @@ src="https://www.facebook.com/tr?id=1429196778916980&ev=PageView&noscript=1"
     </div>
   </div>
 
-  <!-- extra reassurance + final cta but we already have everything -->
   <div class="join-note">
     💎 Instant access • No spam • Live market calls • 100% transparency
   </div>
@@ -461,193 +432,268 @@ src="https://www.facebook.com/tr?id=1429196778916980&ev=PageView&noscript=1"
   </footer>
 </div>
 
-<!-- Comprehensive tracking script: subscribe button + join telegram channel + event tool pixel track -->
+<!-- Toast notification -->
+<div id="trackingToast" class="toast-msg">✅ Event tracked successfully!</div>
+
+<!-- ============================================================ -->
+<!-- COMPLETE PIXEL TRACKING FOR ALL BUTTONS (Lead, Subscribe, CompleteRegistration, Custom Events) -->
+<!-- Pixel ID: 1429196778916980 | Telegram Link: https://t.me/+YdkXP1QvkE1jODg9 -->
+<!-- ============================================================ -->
 <script>
-  (function() {
-    // Helper to fire ALL pixel events (Lead, Subscribe, CustomEvent "JoinTelegram")
-    function fireAllPixelEvents(buttonElement, buttonName, position) {
-      if (typeof fbq !== 'function') {
-        console.warn("Facebook Pixel not ready. Tracking skipped but link works.");
-        return;
-      }
-      
-      // Standard Lead event (primary conversion)
-      fbq('track', 'Lead', {
-        content_name: buttonName,
-        content_category: 'Telegram_Channel_Join',
-        button_position: position,
-        method: 'Telegram_Redirect',
-        currency: 'INR',
-        value: 0
-      });
-      
-      // Subscribe event (Meta standard event for subscriptions)
-      fbq('track', 'Subscribe', {
-        content_name: 'Telegram_Channel_Subscription',
-        status: 'joined',
-        button_name: buttonName,
-        location: position,
-        channel: 'PANKAJ_BHARDWAJ_TELEGRAM'
-      });
-      
-      // Custom event for deeper analytics (Event Tool Pixel Track)
-      if (fbq && fbq('trackCustom')) {
-        fbq('trackCustom', 'JoinTelegramChannel', {
-          button_label: buttonName,
-          position_on_page: position,
-          page_section: 'cta_telegram',
-          timestamp: new Date().toISOString()
-        });
-      } else {
-        // Fallback: track CustomEvent using standard track with custom event name (some pixels accept)
-        fbq('track', 'CustomEvent', {
-          event_name: 'JoinTelegramChannel',
-          button_name: buttonName,
-          position: position
-        });
-      }
-      
-      // Additional custom parameter for full event tool compliance
-      console.log(`[FB Pixel] Events fired: Lead, Subscribe, Custom(JoinTelegram) for "${buttonName}" at "${position}"`);
-      
-      // Also record to window dataLayer for any third party if needed
-      if (window.gtag) {
-        window.gtag('event', 'telegram_join', {
-          'event_category': 'engagement',
-          'event_label': buttonName,
-          'value': 1
-        });
-      }
+(function() {
+    // Helper to show toast
+    function showToast(message, duration = 1500) {
+        const toast = document.getElementById('trackingToast');
+        if (toast) {
+            toast.textContent = message || '✅ Event tracked!';
+            toast.classList.add('show');
+            setTimeout(() => toast.classList.remove('show'), duration);
+        }
     }
     
-    // Function to attach tracking to all telegram links (Join + Subscribe buttons)
-    const allTelegramLinks = document.querySelectorAll('a[href*="t.me/+JtulbKXI8aE5N2Fl"], a[href*="t.me/+JtulbKXI8aE5N2Fl"]');
+    // Get device type
+    const deviceType = /Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent) ? 'mobile' : 'desktop';
     
-    // Track each link individually
-    function setupTrackingForLink(link) {
-      // Get custom attributes or generate descriptive name
-      let buttonName = link.getAttribute('data-track-name') || 'Telegram_Join_Button';
-      let position = link.getAttribute('data-position') || 'unknown_section';
-      
-      // Special classification for Subscribe button specifically
-      if (link.id === 'subscribeBtnSpecial') {
-        buttonName = 'Subscribe_Telegram_Button_Special';
-        position = 'dedicated_subscribe_section_below_buttons';
-        // Override if not set
-        if (!link.getAttribute('data-track-name')) {
-          link.setAttribute('data-track-name', buttonName);
+    // Main tracking function - fires ALL required pixel events
+    function fireAllPixelEvents(buttonElement, buttonName, buttonPosition) {
+        if (typeof fbq !== 'function') {
+            console.warn("⚠️ Facebook Pixel not loaded. Check pixel ID: 1429196778916980");
+            showToast("📱 Joining channel...", 1200);
+            return false;
         }
-        if (!link.getAttribute('data-position')) {
-          link.setAttribute('data-position', position);
-        }
-      } else if (link.id === 'joinBtnPrimary') {
-        buttonName = 'Join_Primary_Below_Name';
-        position = 'first_under_name_direct';
-      } else if (link.id === 'joinBtnSecondary') {
-        buttonName = 'Join_Secondary_Below_Name';
-        position = 'second_under_name_direct';
-      }
-      
-      // Remove any existing click listener to avoid duplicates (but safe)
-      const newLink = link.cloneNode(true);
-      if (link.parentNode) {
-        link.parentNode.replaceChild(newLink, link);
-      }
-      
-      // Add fresh click handler with event tracking
-      newLink.addEventListener('click', function(e) {
-        // Fire pixel events BEFORE redirect (critical for conversion tracking)
-        fireAllPixelEvents(newLink, buttonName, position);
         
-        // Optional: small delay to ensure pixel fires (but modern browsers handle sync)
-        // No delay to keep user experience smooth, pixel fires instantly
-        // Let the link redirect naturally.
-        console.log(`[Click Track] Redirecting to Telegram via ${buttonName}`);
+        const eventTimestamp = new Date().toISOString();
+        const telegramLink = "https://t.me/+YdkXP1QvkE1jODg9";
         
-        // Because we replaced link, href is preserved - all good
-        // Additional safety: ensure fbq queue flushed? Browsers maintain network requests.
+        // 1. LEAD Event (Primary conversion for subscriptions)
+        fbq('track', 'Lead', {
+            content_name: buttonName,
+            content_category: 'Telegram_Channel_Join_Official',
+            button_position: buttonPosition,
+            cta_label: buttonName,
+            telegram_link: 't.me/+YdkXP1QvkE1jODg9',
+            method: 'Telegram_Invite_Click',
+            currency: 'INR',
+            value: 0.01,
+            pixel_id: '1429196778916980'
+        });
+        
+        // 2. SUBSCRIBE Event (Standard Meta event for channel subscriptions)
+        fbq('track', 'Subscribe', {
+            content_name: 'PANKAJ_BHARDWAJ_Official_Telegram_Channel',
+            status: 'subscribed',
+            button_position: buttonPosition,
+            channel_name: 'PANKAJ_BHARDWAJ_STOCK_ZONE',
+            subscription_method: 'telegram_join_link',
+            channel_link: 't.me/+YdkXP1QvkE1jODg9',
+            button_used: buttonName
+        });
+        
+        // 3. COMPLETE REGISTRATION Event (funnel tracking)
+        fbq('track', 'CompleteRegistration', {
+            registration_method: 'Telegram_Subscribe_Button',
+            content_name: 'PANKAJ_STOCK_MARKET_OFFICIAL_CHANNEL',
+            status: 'joined',
+            button_used: buttonName,
+            button_location: buttonPosition,
+            channel_owner: 'PANKAJ_BHARDWAJ',
+            niche: 'Nifty_BankNifty_Stock_Options'
+        });
+        
+        // 4. Custom Event: JoinTelegramClick (detailed click analytics)
+        fbq('trackCustom', 'JoinTelegramClick', {
+            event_source: 'PANKAJ_BHARDWAJ_LandingPage',
+            button_position: buttonPosition,
+            button_name: buttonName,
+            url_destination: telegramLink,
+            device_type: deviceType,
+            timestamp_ms: Date.now(),
+            pixel_version: '1429196778916980_v2'
+        });
+        
+        // 5. Custom Event: SubscribeChannel (Telegram specific)
+        fbq('trackCustom', 'SubscribeChannel', {
+            channel_type: 'Telegram',
+            channel_name: 'PANKAJ_BHARDWAJ_OFFICIAL',
+            join_position: buttonPosition,
+            button_label: buttonName,
+            timestamp: eventTimestamp,
+            campaign_source: 'premium_blue_landing',
+            accuracy_claim: '80-90_percent',
+            daily_signals: '3-4 observational_calls'
+        });
+        
+        // 6. Custom Event: StockMarketSubscription
+        fbq('trackCustom', 'StockMarketSubscription', {
+            trader_level: 'all_levels',
+            daily_signals: '3-4 observational calls',
+            points_range: '100-300_points',
+            channel_owner: 'PANKAJ_BHARDWAJ',
+            nifty_banknifty: 'active'
+        });
+        
+        console.log(`✅ [Pixel 1429196778916980] Events: Lead, Subscribe, CompleteRegistration, JoinTelegramClick, SubscribeChannel, StockMarketSubscription | Button: ${buttonName} | Position: ${buttonPosition}`);
+        showToast(`✅ Joined! Pixel events tracked (${buttonPosition === 'first_under_name' ? 'TOP' : buttonPosition === 'dedicated_subscribe_section' ? 'SUBSCRIBE' : 'BOTTOM'})`, 1600);
         return true;
-      });
-      
-      // Also preserve original href and all attributes
-      if (newLink.getAttribute('href') !== link.getAttribute('href')) {
-        newLink.setAttribute('href', link.getAttribute('href'));
-      }
     }
     
-    // Select all relevant buttons/links that lead to telegram invite link
-    const allJoinElements = document.querySelectorAll('.telegram-btn, .subscribe-telegram-btn, a[href*="t.me/+JtulbKXI8aE5N2Fl"]');
-    allJoinElements.forEach(link => {
-      setupTrackingForLink(link);
-    });
-    
-    // Additional fallback observer if dynamically added? but static fine.
-    // Also track scroll depth as extra event tool
-    let scrollTracked25 = false;
-    let scrollTracked50 = false;
-    window.addEventListener('scroll', function() {
-      const scrollPercent = (window.scrollY / (document.body.scrollHeight - window.innerHeight)) * 100;
-      if (!scrollTracked25 && scrollPercent >= 25) {
-        if (typeof fbq === 'function') {
-          fbq('track', 'ScrollDepth', { depth: '25%', page: 'pankaj_bhardwaj_landing' });
-          fbq('trackCustom', 'EngagementScroll', { percent: 25 });
-          console.log('[Event Tool] Scroll depth 25% tracked');
+    // Function to attach tracking to buttons with delay for pixel reliability
+    function attachTrackingToButton(button) {
+        if (!button) return;
+        
+        let buttonName = button.getAttribute('data-button-name') || 'Telegram_Join_Button';
+        let buttonPosition = button.getAttribute('data-button-position') || 'unknown';
+        
+        // Override based on ID for consistency
+        if (button.id === 'joinBtnPrimary') {
+            buttonName = 'Join_Primary_Below_Name';
+            buttonPosition = 'first_under_name';
+        } else if (button.id === 'joinBtnSecondary') {
+            buttonName = 'Join_Secondary_Below_Name';
+            buttonPosition = 'second_under_name';
+        } else if (button.id === 'subscribeBtnSpecial') {
+            buttonName = 'Subscribe_Button_Special_Dedicated';
+            buttonPosition = 'dedicated_subscribe_section';
         }
-        scrollTracked25 = true;
-      }
-      if (!scrollTracked50 && scrollPercent >= 50) {
-        if (typeof fbq === 'function') {
-          fbq('track', 'ScrollDepth', { depth: '50%', page: 'landing' });
-          fbq('trackCustom', 'EngagementScroll', { percent: 50 });
-          console.log('[Event Tool] Scroll depth 50% tracked');
-        }
-        scrollTracked50 = true;
-      }
-    });
+        
+        // Update attributes
+        button.setAttribute('data-button-name', buttonName);
+        button.setAttribute('data-button-position', buttonPosition);
+        
+        let isProcessing = false;
+        
+        // Clone and replace to ensure clean event listeners
+        const newButton = button.cloneNode(true);
+        button.parentNode.replaceChild(newButton, button);
+        
+        newButton.addEventListener('click', function(event) {
+            if (isProcessing) return;
+            isProcessing = true;
+            
+            const targetUrl = this.href;
+            event.preventDefault();
+            
+            // Fire all tracking events
+            fireAllPixelEvents(this, buttonName, buttonPosition);
+            
+            // Small delay to ensure pixel events are sent
+            setTimeout(function() {
+                if (targetUrl && targetUrl !== '#') {
+                    window.open(targetUrl, '_blank');
+                }
+                isProcessing = false;
+            }, 200);
+        });
+        
+        return newButton;
+    }
     
-    // Track page view enhanced (already done by pixel init, but we send custom ViewContent)
+    // Get all buttons and attach tracking
+    const topBtn = document.getElementById('joinBtnPrimary');
+    const secondBtn = document.getElementById('joinBtnSecondary');
+    const subscribeBtn = document.getElementById('subscribeBtnSpecial');
+    
+    attachTrackingToButton(topBtn);
+    attachTrackingToButton(secondBtn);
+    attachTrackingToButton(subscribeBtn);
+    
+    // ========== ADVANCED ENGAGEMENT TRACKING ==========
     if (typeof fbq === 'function') {
-      fbq('track', 'ViewContent', {
-        content_name: 'PANKAJ_BHARDWAJ_Telegram_Landing',
-        content_category: 'StockMarket_Channel',
-        currency: 'INR',
-        value: 0
-      });
-      fbq('trackCustom', 'LandingPageViewed', {
-        designer: 'PankajBhardwaj',
-        version: '2.0_EventTool'
-      });
+        // Scroll depth tracking
+        let scrollTracked25 = false, scrollTracked50 = false, scrollTracked75 = false;
+        window.addEventListener('scroll', function() {
+            const scrollPercent = (window.scrollY + window.innerHeight) / document.documentElement.scrollHeight;
+            if (scrollPercent >= 0.25 && !scrollTracked25) {
+                scrollTracked25 = true;
+                fbq('trackCustom', 'ScrollDepth', { depth_percent: 25, page: 'pankaj_bhardwaj_official', pixel_id: '1429196778916980' });
+                console.log('📊 Scroll 25% tracked');
+            }
+            if (scrollPercent >= 0.50 && !scrollTracked50) {
+                scrollTracked50 = true;
+                fbq('trackCustom', 'ScrollDepth', { depth_percent: 50, page: 'pankaj_bhardwaj_official', pixel_id: '1429196778916980' });
+                console.log('📊 Scroll 50% tracked');
+            }
+            if (scrollPercent >= 0.75 && !scrollTracked75) {
+                scrollTracked75 = true;
+                fbq('trackCustom', 'ScrollDepth', { depth_percent: 75, page: 'pankaj_bhardwaj_official', pixel_id: '1429196778916980' });
+                console.log('📊 Scroll 75% tracked');
+            }
+        });
+        
+        // Time on page tracking
+        let sessionStart = Date.now();
+        window.addEventListener('beforeunload', function() {
+            const timeSpent = Math.floor((Date.now() - sessionStart) / 1000);
+            if (timeSpent > 5) {
+                fbq('trackCustom', 'TimeOnPage', {
+                    duration_seconds: timeSpent,
+                    page_type: 'Telegram_Subscribe_Official',
+                    pixel_id: '1429196778916980'
+                });
+                console.log(`⏱️ Time on page: ${timeSpent}s`);
+            }
+        });
+        
+        // Button hover intent tracking
+        let hoverTracked = false;
+        document.body.addEventListener('mouseover', function(e) {
+            const target = e.target.closest('.telegram-btn, .subscribe-telegram-btn');
+            if (target && !hoverTracked) {
+                hoverTracked = true;
+                fbq('trackCustom', 'ButtonHoverIntent', { button_type: 'Telegram_Join', action: 'hover', pixel_id: '1429196778916980' });
+                setTimeout(() => { hoverTracked = false; }, 3000);
+            }
+        });
     }
     
-    // Ensure that any new dynamic element click tracking using event delegation (for safety)
-    document.body.addEventListener('click', function(e) {
-      const target = e.target.closest('a');
-      if (target && target.href && target.href.includes('t.me/+JtulbKXI8aE5N2Fl')) {
-        // Check if tracking already attached: if not, fire extra.
-        let alreadyTracked = target.hasAttribute('data-tracked');
-        if (!alreadyTracked) {
-          let btnName = target.innerText.trim().substring(0, 40) || 'Telegram_Link_Dynamic';
-          let pos = 'dynamic_click';
-          if (typeof fbq === 'function') {
-            fbq('track', 'Lead', { content_name: btnName, content_category: 'dynamic_telegram', button_position: pos });
-            fbq('track', 'Subscribe', { content_name: 'Telegram_Channel_Join_Dynamic' });
-            console.log('[Delegation] Pixel tracked for dynamic telegram click');
-          }
-          target.setAttribute('data-tracked', 'true');
-        }
-      }
+    // Additional PageView verification
+    if (typeof fbq === 'function') {
+        setTimeout(function() {
+            fbq('track', 'ViewContent', {
+                content_name: 'PANKAJ_BHARDWAJ_Official_Landing',
+                content_category: 'Stock_Market_Channel',
+                currency: 'INR',
+                pixel_id: '1429196778916980'
+            });
+            console.log('📄 ViewContent confirmed for Pixel 1429196778916980');
+        }, 500);
+    }
+    
+    // Ensure all Telegram links have proper attributes
+    document.querySelectorAll('a[href*="t.me"]').forEach(link => {
+        link.setAttribute('target', '_blank');
+        link.setAttribute('rel', 'noopener noreferrer');
     });
     
-    console.log('✅ All Join Telegram & Subscribe buttons are pixel-tracked with Lead, Subscribe & Custom events (Event Tool ready).');
-  })();
+    // Debug console output
+    console.log('%c🔥 PANKAJ BHARDWAJ | OFFICIAL PIXEL ACTIVE 🔥', 'background: #0f2b6d; color: #ff9800; font-weight: bold; font-size: 13px; padding: 4px 8px; border-radius: 10px;');
+    console.log('✅ Pixel ID: 1429196778916980');
+    console.log('✅ Telegram Link: https://t.me/+YdkXP1QvkE1jODg9');
+    console.log('✅ Events: Lead, Subscribe, CompleteRegistration, JoinTelegramClick, SubscribeChannel, StockMarketSubscription');
+    console.log('✅ All 3 buttons (Primary, Secondary, Subscribe) are fully tracked!');
+    
+    // Debug helper
+    window.pankajOfficialTracker = {
+        testLead: function() {
+            if (typeof fbq === 'function') {
+                fbq('track', 'Lead', { test_mode: true, pixel_id: '1429196778916980' });
+                console.log('✅ Test Lead sent with pixel 1429196778916980');
+            } else {
+                console.error('fbq not ready');
+            }
+        },
+        getStatus: () => typeof fbq === 'function' ? 'Pixel Active (1429196778916980)' : 'Pixel Not Loaded',
+        getTelegramLink: () => 'https://t.me/+YdkXP1QvkE1jODg9'
+    };
+})();
 </script>
 
-<!-- Additional inline assurance: all required buttons are present:
-     1. Two buttons under "PANKAJ BHARDWAJ" (Join Telegram Channel & GET FREE CALLS).
-     2. One explicit SUBSCRIBE button (dedicated section).
-     3. Stock market benefits and NIFTY points.
-     4. Facebook Pixel integrated with multiple event types: Lead, Subscribe, CustomEvent(JoinTelegramChannel), ScrollDepth, ViewContent.
-     5. Event tool pixel tracking fully functional.
--->
+<!-- Noscript fallback for critical events -->
+<noscript>
+    <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1429196778916980&ev=Lead&noscript=1"/>
+    <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1429196778916980&ev=Subscribe&noscript=1"/>
+    <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1429196778916980&ev=CompleteRegistration&noscript=1"/>
+</noscript>
+
 </body>
 </html>
